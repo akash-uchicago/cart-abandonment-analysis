@@ -1,0 +1,10 @@
+Predictor,Levels,Deviance DF,Deviance ChiSq,Deviance Sig,McFadden R2,Max/Min Odds Ratio
+Bought before,2,1,557.556895,0.0,0.009746,2.752851
+Cart value,6,5,389.651965,0.0,0.006811,1.776153
+Items carted,3,2,223.249228,0.0,0.003902,1.859174
+Visitor,2,1,143.211813,0.0,0.002503,1.294872
+Minutes to first cart,5,4,134.404659,0.0,0.002349,1.504358
+Product category,6,5,129.046789,0.0,0.002256,1.547185
+Hour session started (UTC),6,5,51.262605,0.0,0.000896,1.210292
+Product views before first cart,4,3,14.776182,0.002018,0.000258,1.747494
+Weekday,7,6,11.707217,0.068828,0.000205,1.119758

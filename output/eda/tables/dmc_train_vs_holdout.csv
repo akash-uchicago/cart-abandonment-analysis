@@ -1,0 +1,27 @@
+Predictor,Level,Share (training),Share (holdout),Abandon rate (training),Abandon rate (holdout)
+Logged in,No,0.4588,0.5068,0.7412,0.7467
+Logged in,Yes,0.5412,0.4932,0.3479,0.3183
+Items in basket,0-1,0.4874,0.4593,0.6422,0.6643
+Items in basket,2,0.1941,0.1883,0.5186,0.5359
+Items in basket,3,0.1175,0.1223,0.4772,0.5281
+Items in basket,4-5,0.1053,0.112,0.3152,0.3333
+Items in basket,6+,0.0958,0.1181,0.2656,0.2325
+Products clicked,0-1,0.0688,0.0704,0.7234,0.808
+Products clicked,2-3,0.227,0.2206,0.617,0.6569
+Products clicked,4-6,0.1754,0.1554,0.5366,0.5286
+Products clicked,7-12,0.1921,0.1711,0.5011,0.5059
+Products clicked,13-25,0.1745,0.1786,0.4686,0.4565
+Products clicked,26+,0.1623,0.2038,0.4093,0.4089
+Average item price,<10,0.1191,0.129,0.6362,0.6761
+Average item price,10-20,0.2482,0.249,0.4397,0.4076
+Average item price,20-40,0.2621,0.243,0.4341,0.4219
+Average item price,40-80,0.1518,0.1493,0.557,0.5716
+Average item price,80-200,0.0874,0.0953,0.637,0.6822
+Average item price,200+,0.1258,0.129,0.679,0.7011
+Average item price,Unknown,0.0057,0.0054,0.7086,0.6296
+Hour session started,00-05,0.0276,0.1219,0.7717,0.7566
+Hour session started,06-09,0.1169,0.0,0.5624,
+Hour session started,10-13,0.2725,0.0,0.5512,
+Hour session started,14-17,0.3061,0.0,0.4881,
+Hour session started,18-21,0.2316,0.6658,0.4945,0.4817
+Hour session started,22-23,0.0453,0.2123,0.599,0.577

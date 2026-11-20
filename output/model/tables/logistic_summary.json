@@ -1,0 +1,49 @@
+{
+  "n_train": 48677,
+  "n_holdout": 4955,
+  "abandon_rate_train": 0.5283398730406558,
+  "abandon_rate_holdout": 0.5354187689202825,
+  "main_effects": [
+    "logged_in",
+    "items_band",
+    "avg_price_band",
+    "hour_band",
+    "credit_limit_band",
+    "clicks_band",
+    "customer_age_band",
+    "payments_band",
+    "customer_score_band",
+    "account_age_band"
+  ],
+  "final_model": "Main effects + interactions",
+  "final_spec": [
+    "logged_in",
+    "items_band",
+    "avg_price_band",
+    "hour_band",
+    "credit_limit_band",
+    "clicks_band",
+    "customer_age_band",
+    "payments_band",
+    "customer_score_band",
+    "account_age_band",
+    "logged_in * clicks_band",
+    "logged_in * items_band",
+    "logged_in * avg_price_band"
+  ],
+  "reference_shopper": {
+    "logged_in": "Yes",
+    "account_age_band": "10+ yr",
+    "credit_limit_band": "1501-4000",
+    "customer_age_band": "41-50",
+    "customer_score_band": "501-550",
+    "payments_band": "6-20",
+    "items_band": "0-1",
+    "avg_price_band": "20-40",
+    "clicks_band": "2-3",
+    "hour_band": "14-17"
+  },
+  "profiles": 2160,
+  "profiles_observed_30plus": 478,
+  "profiles_above_half": 0.5398148148148149
+}

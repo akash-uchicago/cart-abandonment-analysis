@@ -1,0 +1,18 @@
+Predictor,Group,Levels,Deviance DF,Deviance ChiSq,Deviance Sig,McFadden R2,Max/Min Odds Ratio,AUC,Iterations
+Account age,Customer,7,6,7898.98583,0.0,0.117328,6.235875,0.707343,5
+Credit limit (maxVal),Customer,7,6,7893.39685,0.0,0.117245,6.895133,0.706896,5
+Customer age,Customer,7,6,7880.299949,0.0,0.11705,6.267992,0.706837,5
+Customer score,Customer,7,6,7871.628091,0.0,0.116921,6.130897,0.705529,5
+Past payments,Customer,6,5,7798.104043,0.0,0.115829,6.235146,0.702584,5
+Days since last order,Customer,6,5,7755.570233,0.0,0.115197,6.370261,0.699113,5
+Form of address,Customer,4,3,7743.677305,0.0,0.115021,5.428229,0.697019,5
+Logged in,Customer,2,1,7741.741763,0.0,0.114992,5.368932,0.69596,5
+Items in basket,Behavior,5,4,3598.005857,0.0,0.053443,4.964536,0.640839,5
+Basket value,Behavior,8,7,2364.55502,0.0,0.035122,3.788761,0.62117,5
+Average item price,Behavior,7,6,1949.879854,0.0,0.028963,3.170336,0.606783,5
+Products clicked,Behavior,6,5,1487.787887,0.0,0.022099,3.774872,0.595775,5
+Hour session started,Context,6,5,588.37703,0.0,0.008739,3.546164,0.548751,5
+Time on site before checkout,Behavior,6,5,412.73637,0.0,0.006131,1.651307,0.551721,4
+Deepest checkout step (excluded),Excluded,6,5,26802.778769,0.0,0.398115,218.198476,0.883127,8
+Delivery status (excluded),Excluded,8,7,14816.15932,0.0,0.220072,246.617388,0.713556,9
+Reached checkout (excluded),Excluded,2,1,12316.807837,0.0,0.182948,38.440262,0.687236,8

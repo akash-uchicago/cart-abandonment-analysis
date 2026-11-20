@@ -1,0 +1,7 @@
+,Account age,Credit limit,Payments,Customer age,Customer score,Days since order
+Account age,1.0,0.516,0.316,0.462,0.239,-0.112
+Credit limit,0.516,1.0,0.484,0.319,0.287,-0.237
+Payments,0.316,0.484,1.0,0.155,0.14,-0.408
+Customer age,0.462,0.319,0.155,1.0,0.198,-0.065
+Customer score,0.239,0.287,0.14,0.198,1.0,-0.038
+Days since order,-0.112,-0.237,-0.408,-0.065,-0.038,1.0

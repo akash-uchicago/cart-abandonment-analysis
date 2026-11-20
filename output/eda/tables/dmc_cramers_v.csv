@@ -1,0 +1,11 @@
+,Hour session started,Products clicked,Items in basket,Basket value,Average item price,Time on site before checkout,Logged in,Account age,Credit limit (maxVal),Past payments
+Hour session started,1.0,0.062,0.03,0.043,0.044,0.056,0.097,0.046,0.047,0.049
+Products clicked,0.062,1.0,0.338,0.178,0.171,0.455,0.166,0.077,0.082,0.078
+Items in basket,0.03,0.338,1.0,0.295,0.172,0.21,0.212,0.111,0.111,0.11
+Basket value,0.043,0.178,0.295,1.0,0.624,0.117,0.183,0.078,0.079,0.087
+Average item price,0.044,0.171,0.172,0.624,1.0,0.064,0.216,0.091,0.092,0.101
+Time on site before checkout,0.056,0.455,0.21,0.117,0.064,1.0,0.088,0.05,0.057,0.05
+Logged in,0.097,0.166,0.212,0.183,0.216,0.088,1.0,1.0,1.0,1.0
+Account age,0.046,0.077,0.111,0.078,0.091,0.05,1.0,1.0,0.641,0.511
+Credit limit (maxVal),0.047,0.082,0.111,0.079,0.092,0.057,1.0,0.641,1.0,0.543
+Past payments,0.049,0.078,0.11,0.087,0.101,0.05,1.0,0.511,0.543,1.0

@@ -1,0 +1,14 @@
+{
+  "cells": 997,
+  "sessions": 490398,
+  "abandoned": 20508,
+  "rate_per_1000": 41.81909387884942,
+  "iterations": 6,
+  "non_aliased_params": 29,
+  "residual_df": 968,
+  "pearson_chisq_df": 1.0660916866401902,
+  "deviance_df": 1.089457093791595,
+  "baseline_per_1000": 35.924113943679416,
+  "reference_month": "Month_2020-11",
+  "reference_hour": "Hour_11"
+}

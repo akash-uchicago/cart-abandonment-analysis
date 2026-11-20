@@ -1,0 +1,25 @@
+,Type,Missing share (actions),Distinct values
+sessionNo,int64,0.0,50000
+startHour,int64,0.0,24
+startWeekday,int64,0.0,3
+duration,float64,0.0,369334
+cCount,int64,0.0,201
+cMinPrice,float64,0.0064,725
+cMaxPrice,float64,0.0064,873
+cSumPrice,float64,0.0064,72989
+bCount,int64,0.0,109
+bMinPrice,float64,0.012,747
+bMaxPrice,float64,0.012,761
+bSumPrice,float64,0.012,20247
+bStep,float64,0.446,5
+onlineStatus,str,0.3738,2
+availability,str,0.3852,7
+customerNo,float64,0.3522,25037
+maxVal,float64,0.3584,178
+customerScore,float64,0.3584,307
+accountLifetime,float64,0.3584,462
+payments,float64,0.3522,227
+age,float64,0.3529,78
+address,float64,0.3522,3
+lastOrder,float64,0.3522,677
+order,str,0.0,2

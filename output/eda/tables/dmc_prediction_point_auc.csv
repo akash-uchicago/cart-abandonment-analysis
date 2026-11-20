@@ -1,0 +1,6 @@
+Feature,AUC at end of session,AUC before checkout
+Time on site,0.684,0.551
+Products clicked,0.642,0.598
+Items in basket,0.689,0.641
+Basket value,0.57,0.538
+Cheapest item price,0.623,0.599

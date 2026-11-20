@@ -1,0 +1,7 @@
+,Value
+Predictors,"Logged in, Account age, Items in basket, Products clicked, Average item price, Hour session started"
+Observed value combinations,3852
+Combinations with one outcome only,1477
+Share of combinations,0.3834
+Sessions in those combinations,3761
+Share of sessions,0.0773

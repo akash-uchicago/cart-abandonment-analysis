@@ -1,0 +1,17 @@
+,Value
+Events (raw),885129
+Exact duplicate events,655
+Events without a session id,165
+First event (UTC),2020-09-24 11:57:06
+Last event (UTC),2021-02-28 23:59:09
+Calendar days covered,158
+Users,407283
+Products,53453
+Sessions,490398
+Sessions with more than one user id,214
+Sessions lasting more than one day,10362
+Median events per session,1.0
+Share of events missing category_code,0.2669
+Share of events missing brand,0.2399
+Share of events with price <= 0,0.0
+remove_from_cart events,0

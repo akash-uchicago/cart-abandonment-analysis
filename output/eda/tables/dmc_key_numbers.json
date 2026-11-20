@@ -1,0 +1,34 @@
+{
+  "raw_actions": 429013,
+  "raw_columns": 24,
+  "raw_sessions": 50000,
+  "actions_per_session_median": 6.0,
+  "weekdays_train": {
+    "5": 17872,
+    "6": 18099,
+    "7": 14029
+  },
+  "weekdays_holdout": {
+    "1": 655,
+    "7": 4456
+  },
+  "population_train": 48677,
+  "population_holdout": 4955,
+  "abandon_rate_train": 0.5283,
+  "abandon_rate_holdout": 0.5354,
+  "empty_basket_order_rate": 0.1778,
+  "logged_in_sessions": 26343,
+  "distinct_customers": 24707,
+  "share_sessions_from_repeat_customers": 0.1165,
+  "max_sessions_one_customer": 8,
+  "share_reaching_checkout": 0.7857,
+  "abandon_rate_no_checkout": 0.9639,
+  "abandon_rate_in_checkout": 0.4096,
+  "abandoned_before_checkout": 10053,
+  "abandoned_during_checkout": 15665,
+  "share_of_abandonment_in_checkout": 0.6091,
+  "median_seconds_in_checkout_order": 483.5,
+  "median_seconds_in_checkout_abandon": 199.7,
+  "share_adding_items_after_checkout_start": 0.2999,
+  "share_of_basket_value_abandoned": 0.5608
+}

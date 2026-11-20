@@ -1,0 +1,6 @@
+,Training,Holdout
+All sessions,50000,5111
+Removed: empty basket,478,48
+Removed: customer 47 (bot-like),638,96
+Removed: starts inside checkout,207,12
+Modeling population,48677,4955

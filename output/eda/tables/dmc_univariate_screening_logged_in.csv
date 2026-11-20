@@ -1,0 +1,8 @@
+Predictor,Group,Levels,Deviance DF,Deviance ChiSq,Deviance Sig,McFadden R2,Max/Min Odds Ratio,AUC,Iterations
+Account age,Customer,6,5,157.244067,0.0,0.004619,1.92507,0.542691,4
+Credit limit (maxVal),Customer,6,5,151.655087,0.0,0.004455,2.128588,0.541016,5
+Customer age,Customer,6,5,138.558186,0.0,0.00407,1.549021,0.540795,4
+Customer score,Customer,6,5,129.886328,0.0,0.003816,1.892662,0.535889,4
+Past payments,Customer,5,4,56.36228,0.0,0.001656,1.480997,0.524844,4
+Days since last order,Customer,5,4,13.82847,0.007863,0.000406,1.234496,0.511825,4
+Form of address,Customer,3,2,1.935542,0.379929,5.7e-05,1.158252,0.503972,4
